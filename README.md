@@ -15,6 +15,12 @@ A standalone Flask-based phase game that reads Excel content automatically.
 
 `python -m pytest -q`
 
+## Render deployment
+
+The `.python-version` file selects Python 3.13, which is compatible with the
+pinned pandas version. Render can use `pip install -r requirements.txt` as the
+build command; the `Procfile` supplies the `gunicorn run:app` start command.
+
 ## File layout
 
 - `run.py` — app entry point.
